@@ -7,26 +7,28 @@
   <title>Personalização | Desalinha handmade</title>
   <link rel="stylesheet" href="style.css">
   <script src="personalizacao.js" defer></script>
+<script src="conta.js" defer></script>
 </head>
 <body class="custom-page">
   <div class="site-shell">
     <div class="topbar">✦ peças artesanais em croché feitas à mão ✦</div>
     <header class="site-header">
-      <a class="brand" href="Início.html" aria-label="Desalinha, voltar ao início">
-        <img src="Imagens/logo-desalinha.jpg" alt="Logótipo Desalinha handmade">
+      <a class="brand" href="index.html" aria-label="Desalinha, voltar ao início">
+        <img src="imagens/logo-desalinha.jpg" alt="Logótipo Desalinha handmade">
         <span class="brand-text"><strong>Desalinha</strong><span>handmade</span></span>
       </a>
       <p class="header-note">Uma ideia tua, feita à mão por nós ♡</p>
       <a class="text-button" href="produtos.html">Ver produtos ↗</a>
     </header>
     <nav class="main-nav" aria-label="Menu principal">
-      <a href="Início.html">Início</a>
-      <a href="Início.html#registo">Registo</a>
+      <a href="index.html">Início</a>
+      <a href="registo.html">Registo</a>
+      <a href="entrar.html">Entrar</a>
       <a href="produtos.html">Produtos</a>
       <a href="personalizacao.html" aria-current="page">Personalização</a>
-      <a href="Início.html#promocoes">Promoções</a>
-      <a href="Início.html#sobre">Sobre nós</a>
-      <a href="Início.html#contactos">Contactos</a>
+      <a href="promocoes.html">Promoções</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="contactos.html">Contactos</a>
     </nav>
     <main class="custom-main">
       <section class="custom-intro">
@@ -43,8 +45,7 @@
               <label for="category">Categoria <span aria-hidden="true">*</span></label>
               <select id="category" name="categoria" required>
                 <option value="">Seleciona uma categoria</option>
-                <option>Biquínis</option><option>Bebé</option><option>Roupa</option><option>Sapatos</option>
-                <option>Natal</option><option>Decoração</option><option>Plantas</option><option>Acessórios</option>
+                
               </select>
             </div>
             <div class="custom-field">
@@ -90,17 +91,17 @@ Conta-nos como imaginas a peça."></textarea>
               <button class="text-button" type="reset">Limpar formulário</button>
             </div>
             
-          </form>
+          <p id="form-message" role="status" hidden></p></form>
         </section>
         <aside class="custom-side">
           <div class="inspiration-card">
-            <img src="Imagens/catos-croche.jpg" alt="Exemplo de catos em croché feitos à mão">
+            <img src="imagens/Plantas/catos-croche.jpg" alt="Exemplo de catos em croché feitos à mão">
             <div class="inspiration-copy"><span class="section-kicker">INSPIRAÇÃO</span><h2>Uma peça só tua</h2><p>Usa uma imagem de exemplo ou descreve a tua ideia. Vamos transformá-la num pedido que possas partilhar connosco.</p></div>
           </div>
           <div class="steps-card">
             <h3>Como funciona?</h3>
             <ol>
-              <li>Seleciona uma das oito categorias.</li>
+              <li>Seleciona uma das categorias disponíveis.</li>
               <li>Escolhe uma ou várias cores e descreve a tua peça.</li>
               <li>Adiciona uma foto de referência, se quiseres.</li>
               <li>Prepara o e-mail e anexa a foto antes de enviar.</li>
@@ -112,7 +113,7 @@ Conta-nos como imaginas a peça."></textarea>
     </main>
     <footer id="contactos">
       <div><strong>DESALINHA</strong><small>Feito à mão em Portugal © <span id="year"></span></small></div>
-      <div class="footer-links"><a href="Início.html">Início</a><a href="produtos.html">Produtos</a><a href="mailto:ola@exemplo.pt">Contactos</a></div>
+      <div class="footer-links"><a href="index.html">Início</a><a href="produtos.html">Produtos</a><a href="mailto:lilianac95@hotmail.com">Contactos</a></div>
     </footer>
   </div>
 </body>

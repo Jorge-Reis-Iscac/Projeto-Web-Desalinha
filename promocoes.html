@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Desalinha: peças de croché feitas à mão. Descobre biquínis, bebé, sapatos, natal, decoração, plantas e acessórios.">
+  <title>Promoções | Desalinha handmade</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+<script src="conta.js" defer></script>
+</head>
+<body class="catalog-page promo-page">
+  <div class="site-shell" id="index">
+    <div class="topbar">✦ peças artesanais em croché feitas à mão ✦</div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Desalinha, voltar ao início">
+        <img src="imagens/logo-desalinha.jpg" alt="Logótipo Desalinha handmade">
+        <div class="brand-text">
+          <strong>Desalinha</strong>
+          <span>handmade</span>
+        </div>
+      </a>
+
+      <div class="search-wrap">
+        <label class="sr-only" for="search">Pesquisar produtos</label>
+        <input id="search" type="search" placeholder="Pesquisar produtos..." autocomplete="off">
+        <span aria-hidden="true">⌕</span>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-button" id="favorites-button" type="button" aria-label="Ver favoritos" title="Ver favoritos">♡ <span id="favorites-count">0</span></button>
+        <button class="icon-button" id="cart-button" type="button" aria-label="Abrir carrinho" title="Abrir carrinho">🛒 <span id="cart-count">0</span></button>
+      </div>
+    </header>
+
+    <nav class="main-nav" aria-label="Menu principal">
+      <a href="index.html">Início</a>
+      <a href="registo.html">Registo</a>
+      <a href="entrar.html">Entrar</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="personalizacao.html">Personalização</a>
+      <a href="promocoes.html" aria-current="page">Promoções</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="contactos.html">Contactos</a>
+    </nav>
+
+    <main class="catalog-main">
+      <section class="catalog-intro">
+        <div>
+          <span class="section-kicker">DESALINHA HANDMADE · CAMPANHAS</span>
+          <h1>Promoções</h1>
+          <p>Descobre artigos a metade do preço e artigos da campanha Leva 3, paga 2.</p>
+        </div>
+        <img src="imagens/logo-desalinha.jpg" alt="Desalinha handmade">
+      </section>
+      <section class="catalog-section" id="produtos">
+        <section class="promo-campaign" aria-labelledby="half-heading">
+          <div class="section-heading">
+            <div>
+              <h2 id="half-heading">50% de desconto</h2>
+              <p>Metade do preço num artigo selecionado de cada categoria.</p>
+            </div>
+          </div>
+          <div class="products" id="product-grid" aria-live="polite"></div>
+          <p id="empty-message" class="empty-message" hidden>Nenhum artigo desta campanha encontrado.</p>
+        </section>
+
+        <section class="promo-campaign" aria-labelledby="three-heading">
+          <div class="section-heading">
+            <div>
+              <h2 id="three-heading">Leva 3, paga 2</h2>
+              <p>Todos os artigos da categoria Bebé. Por cada três artigos elegíveis, o de menor preço é oferecido no carrinho, tendo em conta os descontos já aplicados.</p>
+            </div>
+          </div>
+          <div class="products" id="three-grid" aria-live="polite"></div>
+          <p id="three-empty-message" class="empty-message" hidden>Nenhum artigo desta campanha encontrado.</p>
+        </section>
+      </section>
+    </main>
+    <footer id="contactos">
+      <div><strong>DESALINHA</strong><small>Feito à mão em Portugal © <span id="year"></span></small></div>
+      <div class="footer-links"><a href="index.html">Início</a><a href="mailto:lilianac95@hotmail.com">E-mail</a><a href="https://www.instagram.com/desalinha.handmade/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+    </footer>
+  </div>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer-top"><h2 id="drawer-title">O meu carrinho 🧺</h2><button type="button" class="close-button" id="close-cart" aria-label="Fechar carrinho">×</button></div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="drawer-bottom"><div class="cart-total"><span>Total</span><strong id="cart-total">0,00 €</strong></div><a id="checkout-link" class="button button-primary checkout-button" href="mailto:lilianac95@hotmail.com">Pedir por e-mail ↗</a><small>Loja de demonstração. Altera o e-mail e os contactos antes de publicar.</small></div>
+  </aside>
+</body>
+</html>

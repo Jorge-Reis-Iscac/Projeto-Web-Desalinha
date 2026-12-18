@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --fonte-titulo: Georgia, serif;
+  --fonte-texto: Arial, sans-serif;
+  --fonte-mono: monospace;
+  --cor-marca: #9f665d;
+  --cor-marca-escura: #805048;
+  --cor-foco: #9f665d;
+  --cor-escuro: #3e2d2b;
+  --cor-escuro-realce: #59433f;
+  --cor-fundo: #fffaf6;
+  --cor-texto: #59433f;
+}

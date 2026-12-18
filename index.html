@@ -7,14 +7,15 @@
   <title>Desalinha | Croché feito à mão</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+<script src="conta.js" defer></script>
 </head>
 <body>
-  <div class="site-shell" id="inicio">
+  <div class="site-shell" id="index">
     <div class="topbar">✦ peças artesanais em croché feitas à mão ✦</div>
 
     <header class="site-header">
-      <a class="brand" href="#inicio" aria-label="Desalinha, voltar ao início">
-        <img src="Imagens/logo-desalinha.jpg" alt="Logótipo Desalinha handmade">
+      <a class="brand" href="index.html" aria-label="Desalinha, voltar ao início">
+        <img src="imagens/logo-desalinha.jpg" alt="Logótipo Desalinha handmade">
         <div class="brand-text">
           <strong>Desalinha</strong>
           <span>handmade</span>
@@ -34,13 +35,14 @@
     </header>
 
     <nav class="main-nav" aria-label="Menu principal">
-      <a href="#inicio">Início</a>
-      <a href="#registo">Registo</a>
+      <a href="index.html" aria-current="page">Início</a>
+      <a href="registo.html">Registo</a>
+      <a href="entrar.html">Entrar</a>
       <a href="produtos.html">Produtos</a>
       <a href="personalizacao.html">Personalização</a>
-      <a href="#promocoes">Promoções</a>
-      <a href="#sobre">Sobre nós</a>
-      <a href="#contactos">Contactos</a>
+      <a href="promocoes.html">Promoções</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="contactos.html">Contactos</a>
     </nav>
 
     <main>
@@ -53,7 +55,7 @@
           <span class="hero-doodle" aria-hidden="true">✿</span>
         </div>
         <div class="hero-visual">
-          <img src="Imagens/logo-desalinha.jpg" alt="Desalinha handmade" class="hero-logo-large">
+          <img src="imagens/logo-desalinha.jpg" alt="Desalinha handmade" class="hero-logo-large">
           <strong>Arte em croché<br>com identidade própria.</strong>
         </div>
       </section>
@@ -66,23 +68,14 @@
           </div>
           <p>Escolhe a secção que pretendes explorar</p>
         </div>
-        <div class="categories">
-          <button class="category-card" type="button" data-category="biquinis"><span class="category-art">👙</span><span>Biquínis</span></button>
-          <button class="category-card" type="button" data-category="bebe"><span class="category-art">🧸</span><span>Bebé</span></button>
-          <button class="category-card" type="button" data-category="roupa"><span class="category-art">👗</span><span>Roupa</span></button>
-          <button class="category-card" type="button" data-category="sapatos"><span class="category-art">👟</span><span>Sapatos</span></button>
-          <button class="category-card" type="button" data-category="natal"><span class="category-art">🎄</span><span>Natal</span></button>
-          <button class="category-card" type="button" data-category="decoracao"><span class="category-art">🏡</span><span>Decoração</span></button>
-          <button class="category-card" type="button" data-category="plantas"><span class="category-art">🪴</span><span>Plantas</span></button>
-          <button class="category-card" type="button" data-category="acessorios"><span class="category-art">👜</span><span>Acessórios</span></button>
-        </div>
+        <div class="categories" id="categories" aria-live="polite"></div>
       </section>
 
       <section class="catalog-section products-section" id="produtos">
         <div class="section-heading">
           <div>
             <span class="section-kicker">PRODUTOS</span>
-            <h2>Produtos em destaque</h2>
+            <h2 id="product-heading">Produtos em destaque</h2>
           </div>
           <a class="text-button" href="produtos.html">Ver todos ↗</a>
         </div>
@@ -95,11 +88,7 @@
           <span class="section-kicker">REGISTO</span>
           <h2>Recebe novidades</h2>
           <p>Regista-te para receber novidades, novos lançamentos e campanhas especiais da Desalinha.</p>
-          <form class="simple-form">
-            <input type="text" placeholder="O teu nome">
-            <input type="email" placeholder="O teu e-mail">
-            <button type="button" class="button button-primary">Registar</button>
-          </form>
+          <a class="text-button" href="registo.html">Registar ↗</a>
         </article>
 
         <article class="info-card" id="personalizacao">
@@ -112,13 +101,13 @@
         <article class="info-card" id="promocoes">
           <span class="section-kicker">PROMOÇÕES</span>
           <h2>Campanha em destaque</h2>
-          <p>Todos os produtos apresentados nesta coleção estão disponíveis por <strong>10,00 €</strong> cada.</p>
+          <p>Descobre artigos selecionados com <strong>50% de desconto</strong> e a campanha <strong>Leva 3, paga 2</strong>.</p><p><a class="text-button" href="promocoes.html">Ver promoções ↗</a></p>
         </article>
 
         <article class="info-card" id="sobre">
           <span class="section-kicker">SOBRE NÓS</span>
           <h2>Feito com amor</h2>
-          <p>A Desalinha handmade dedica-se à criação de peças artesanais em croché, unindo delicadeza, criatividade e identidade própria em cada trabalho.</p>
+          <p>A Desalinha handmade dedica-se à criação de peças artesanais em croché, unindo delicadeza, criatividade e identidade própria em cada trabalho.</p><a class="text-button" href="sobre.html">Conhece a nossa história ↗</a>
         </article>
       </section>
     </main>
@@ -129,9 +118,9 @@
         <small>Feito à mão em Portugal © <span id="year"></span></small>
       </div>
       <div class="footer-links">
-        <a href="mailto:ola@exemplo.pt">E-mail</a>
-        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-        <a href="tel:+351900000000">Telefone</a>
+        <a href="mailto:lilianac95@hotmail.com">E-mail</a>
+        <a href="https://www.instagram.com/desalinha.handmade/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="tel:+351927494351">Telefone</a>
       </div>
     </footer>
   </div>
@@ -140,7 +129,7 @@
   <aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
     <div class="drawer-top"><h2 id="drawer-title">O meu carrinho 🧺</h2><button type="button" class="close-button" id="close-cart" aria-label="Fechar carrinho">×</button></div>
     <div id="cart-items" class="cart-items"></div>
-    <div class="drawer-bottom"><div class="cart-total"><span>Total</span><strong id="cart-total">0,00 €</strong></div><a id="checkout-link" class="button button-primary checkout-button" href="mailto:ola@exemplo.pt">Fazer pedido </a></div>
+    <div class="drawer-bottom"><div class="cart-total"><span>Total</span><strong id="cart-total">0,00 €</strong></div><a id="checkout-link" class="button button-primary checkout-button" href="mailto:lilianac95@hotmail.com">Fazer pedido </a></div>
   </aside>
 </body>
 </html>

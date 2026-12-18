@@ -107,8 +107,33 @@ form.addEventListener('submit', event => {
   const hasImage = !!fileInput.files[0];
   const body = `Olá Desalinha!\n\nGostaria de pedir uma peça personalizada.\n\nCategoria: ${category}\nPeça: ${piece}\nCores: ${colors}\nDetalhes: ${details}\nNome: ${name}\nImagem de referência: ${hasImage ? 'Sim — vou anexar a fotografia manualmente.' : 'Não'}\n\nAguardo confirmação de disponibilidade e orçamento. Obrigada!`;
   const subject = `Pedido de personalização - ${category}`;
-  const mailto = `mailto:ola@exemplo.pt?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-
+  const mailto = `mailto:lilianac95@hotmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  message.textContent = "Confirma o envio na tua aplicação de e-mail e anexa a foto, se escolheste uma.";
+  message.hidden = false;
+  location.href = mailto;
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
 updateColor();
+
+// As opções do formulário são as categorias atuais da base de dados.
+(async function carregarCategorias() {
+  const select = document.querySelector('#category');
+  try {
+    const resposta = await fetch('api/catalogo.php?apenas=categorias', {cache:'no-store'});
+    if (!resposta.ok) throw new Error();
+    const {categorias} = await resposta.json();
+    for (const c of categorias) {
+      const opcao = document.createElement('option');
+      opcao.value = c.nome;
+      opcao.textContent = c.nome;
+      select.append(opcao);
+    }
+  } catch {
+    const aviso = document.createElement('option');
+    aviso.disabled = true;
+    aviso.value = "";
+    aviso.textContent = 'Não foi possível carregar as categorias.';
+    select.append(aviso);
+    aviso.selected = true;
+  }
+})();

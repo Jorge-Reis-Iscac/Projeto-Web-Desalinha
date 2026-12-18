@@ -54,7 +54,7 @@ h1 em{font-weight:600;color:#a66e74}
 .section-heading{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 5px 18px}
 .section-heading h2{font-family:'Playfair Display',Georgia,serif;font-size:27px;margin:7px 0 0}
 .section-heading p{font-size:12px;color:var(--muted);margin:0 0 4px}
-.categories{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.categories{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .category-card{background:var(--peach);border:1px solid var(--border);min-height:132px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:var(--ink);font-weight:800;font-size:15px;transition:transform .2s,border-color .2s;padding:10px}
 .category-card:hover,.category-card.active{transform:translateY(-4px);border-color:var(--accent)}
 .category-art{font-size:34px}
@@ -121,7 +121,7 @@ footer small{font-size:11px;color:var(--muted)}
   .hero-copy{padding:30px;min-height:310px}
   .hero-visual{padding:20px}
   .hero-logo-large{width:min(100%,240px)}
-  .categories,.products,.info-grid{grid-template-columns:1fr}
+  .products,.info-grid{grid-template-columns:1fr}
   .section-heading{flex-direction:column;align-items:flex-start}
   footer,footer>div:first-child{flex-direction:column;align-items:center;text-align:center;gap:7px}
   .footer-links{justify-content:center}
@@ -137,7 +137,7 @@ footer small{font-size:11px;color:var(--muted)}
 .catalog-intro img{width:160px;height:160px;object-fit:cover;border:1px solid var(--border)}
 .catalog-page .product-image{height:300px}
 .catalog-page .product-image img{object-fit:contain;background:#fffdfb}
-.catalog-page .categories{grid-template-columns:repeat(4,minmax(0,1fr))}
+.catalog-page .categories{grid-template-columns:repeat(5,minmax(0,1fr))}
 .catalog-page .products{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:900px){.catalog-page .products{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:740px){.catalog-page .products,.catalog-page .categories{grid-template-columns:repeat(2,minmax(0,1fr))}.catalog-intro{padding:20px;min-height:200px}.catalog-intro img{width:110px;height:110px}}
@@ -209,3 +209,15 @@ footer small{font-size:11px;color:var(--muted)}
 .color-picker-row{flex-wrap:wrap;gap:12px}
 .color-picker-row input[type=color]{width:80px;height:48px}
 #color-hex{font-weight:700;letter-spacing:.5px;color:var(--ink)}
+
+.detail-panel{max-width:850px;margin:0 auto;text-align:left}.detail-panel p{line-height:1.75}.contacts-panel{text-align:left}.contacts-panel dt{font-weight:700;margin-top:18px}.contacts-panel dd{margin:5px 0;overflow-wrap:anywhere}.contacts-panel a{text-decoration:underline}.promo-banner{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:24px}.promo-label{color:var(--accent);font-weight:700;font-size:13px}.price del{font-size:12px;color:var(--muted);margin-right:4px}
+
+/* Sobre nós e Contactos: painéis alinhados à esquerda. */
+.info-page .custom-intro, .info-page .detail-panel { text-align: left; padding-inline: clamp(20px, 4vw, 65px); }
+.info-page .detail-panel { max-width: none; width: 100%; margin: 0; }
+.info-page .detail-panel p { max-width: 850px; }
+
+/* Campanhas apresentadas em secções independentes. */
+.promo-campaign + .promo-campaign{margin-top:38px}
+.promo-campaign .section-heading{align-items:flex-start}
+.promo-campaign .section-heading p{margin-top:8px;line-height:1.6}
